@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+extension/node_modules/
+extension/dist/
+backend/target/
+
+# IDEs & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & local secrets
+*.log
+.env
+.env.local
+backend/src/main/resources/application-local.properties

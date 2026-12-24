@@ -1,0 +1,15 @@
+# Copy this to application-local.properties OR set these as environment variables.
+# NEVER commit real passwords or API keys to Git!
+
+server.port=8081
+
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+# Free-tier Google Shopping search (https://serpapi.com)
+pricelens.serpapi.enabled=true
+pricelens.serpapi.api-key=YOUR_FREE_SERPAPI_KEY
+pricelens.serpapi.country=in
+pricelens.serpapi.language=en
+pricelens.serpapi.max-results=20
+pricelens.serpapi.cache-minutes=60

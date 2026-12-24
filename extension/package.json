@@ -1,0 +1,24 @@
+{
+  "name": "pricelens-extension",
+  "private": true,
+  "version": "0.6.0",
+  "description": "PriceLens – Smart Multi-Store Price Comparison Chrome Extension (Manifest V3, JavaScript + React)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --config vite.content.config.js",
+    "test": "node --test tests/format.test.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "vite": "^6.2.0"
+  }
+}
